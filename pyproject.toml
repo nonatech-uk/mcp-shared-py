@@ -1,0 +1,18 @@
+[project]
+name = "mees-shared"
+version = "0.1.0"
+description = "Shared backend utilities for mees.st apps"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "psycopg2-binary>=2.9.0",
+    "pydantic-settings>=2.7.0",
+    "httpx>=0.28.0",
+]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
